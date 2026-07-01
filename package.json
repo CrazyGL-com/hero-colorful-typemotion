@@ -1,7 +1,7 @@
 {
 	"name": "@crazygl/hero-colorful-typemotion",
-	"version": "0.1.0",
-	"description": "Colorful Type Motion — colorful kinetic typography",
+	"version": "0.1.1",
+	"description": "Colorful Type Motion — Each letter cycles through a hue palette on a phase offset — moving colour without a moving gradient. Pick from eight curated palettes spanning soft pastels to electric neon. A customizable CrazyGL animated hero section — WebGL, React, drop-in.",
 	"type": "module",
 	"main": "./dist/index.js",
 	"module": "./dist/index.js",
@@ -21,7 +21,7 @@
 		"LICENSE"
 	],
 	"dependencies": {
-		"@crazygl/core": "^0.1.0"
+		"@crazygl/core": "^0.1.1"
 	},
 	"peerDependencies": {
 		"react": ">=18",
@@ -36,5 +36,27 @@
 	},
 	"publishConfig": {
 		"access": "public"
+	},
+	"keywords": [
+		"colour",
+		"kinetic",
+		"typography",
+		"colorful-typemotion",
+		"crazygl",
+		"hero",
+		"hero-section",
+		"webgl",
+		"react",
+		"animation",
+		"ui",
+		"landing-page",
+		"interactive",
+		"frontend",
+		"component",
+		"canvas",
+		"three"
+	],
+	"bugs": {
+		"url": "https://github.com/crazygl-com/hero-colorful-typemotion/issues"
 	}
 }
