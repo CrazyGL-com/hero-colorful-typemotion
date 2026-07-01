@@ -1,0 +1,19 @@
+crazygl-hero[data-crazygl="colorful-typemotion"] crazygl-content { position: absolute; inset: 0; z-index: 1; display: grid; place-items: center; padding: 24px; }
+crazygl-hero[data-crazygl="colorful-typemotion"] .crazygl-ctm-h {
+	display: inline-flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: center;
+	gap: 0.25em;
+	line-height: 1;
+	letter-spacing: -0.04em;
+	max-width: 96%;
+	text-align: center;
+}
+/* Each word is a non-wrapping flex item — the row only breaks between
+   words, never mid-word. */
+crazygl-hero[data-crazygl="colorful-typemotion"] .crazygl-ctm-w {
+	display: inline-flex;
+	flex-wrap: nowrap;
+}
+crazygl-hero[data-crazygl="colorful-typemotion"] .crazygl-ctm-c { display: inline-block; min-width: 0.18em; will-change: color; }

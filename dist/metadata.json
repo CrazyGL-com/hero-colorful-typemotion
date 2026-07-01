@@ -1,0 +1,173 @@
+{
+	"name": "Colorful Type Motion",
+	"slug": "colorful-typemotion",
+	"version": 3,
+	"description": "Each letter cycles through a hue palette on a phase offset \u2014 moving colour without a moving gradient. Pick from eight curated palettes spanning soft pastels to electric neon.",
+	"dependencies": [],
+	"authorName": "@ybouane",
+	"authorUrl": "https://x.com/ybouane",
+	"tags": [
+		"colour",
+		"kinetic",
+		"typography"
+	],
+	"category": "Typography",
+	"featured": false,
+	"dateCreated": 1781222400000,
+	"poster": "/images/heroes/colorful-typemotion.png",
+	"install": {
+		"package": "@crazygl/hero-colorful-typemotion"
+	},
+	"config": {
+		"managedWidth": true,
+		"innerWidth": 1200,
+		"managedHeight": true,
+		"defaultHeight": 720,
+		"styleInheritance": "none",
+		"usesCanvas": false,
+		"usesWebGL": false,
+		"usesThree": false,
+		"pointerTracking": false,
+		"resizeTracking": true,
+		"scrollTracking": false,
+		"supportsImages": false,
+		"supportsTransparency": true,
+		"interactive": false,
+		"supportsFontCustomization": true,
+		"interactivityModes": [
+			"none"
+		],
+		"interactivity": "none"
+	},
+	"customizer": {
+		"sections": [
+			{
+				"label": "Content",
+				"fields": [
+					{
+						"id": "heading",
+						"label": "Heading",
+						"type": "text",
+						"default": "colour in motion"
+					}
+				]
+			},
+			{
+				"label": "Palette",
+				"fields": [
+					{
+						"id": "palette",
+						"label": "Palette",
+						"type": "select",
+						"default": "pastel",
+						"options": [
+							{
+								"label": "Pastel (soft, milky)",
+								"value": "pastel"
+							},
+							{
+								"label": "Rainbow (full spectrum)",
+								"value": "rainbow"
+							},
+							{
+								"label": "Neon (lit-sign glow)",
+								"value": "neon"
+							},
+							{
+								"label": "Candy (pink \u2192 purple \u2192 red)",
+								"value": "candy"
+							},
+							{
+								"label": "Sunset (red \u2192 orange \u2192 yellow)",
+								"value": "sunset"
+							},
+							{
+								"label": "Ocean (cyan \u2192 teal \u2192 blue)",
+								"value": "ocean"
+							},
+							{
+								"label": "Forest (mossy greens)",
+								"value": "forest"
+							},
+							{
+								"label": "Mono (cool blue-grey)",
+								"value": "mono"
+							}
+						]
+					}
+				]
+			},
+			{
+				"label": "Motion",
+				"fields": [
+					{
+						"id": "speed",
+						"label": "Cycle speed",
+						"type": "slider",
+						"default": 0.8,
+						"min": 0.1,
+						"max": 4,
+						"step": 0.05
+					},
+					{
+						"id": "phaseStep",
+						"label": "Per-letter phase",
+						"type": "slider",
+						"default": 30,
+						"min": 0,
+						"max": 90,
+						"step": 1,
+						"unit": "\u00b0"
+					}
+				]
+			},
+			{
+				"label": "Typography",
+				"fields": [
+					{
+						"id": "fontSize",
+						"label": "Font size",
+						"type": "slider",
+						"default": 150,
+						"min": 28,
+						"max": 280,
+						"step": 1,
+						"unit": "px"
+					},
+					{
+						"id": "headingFontFamily",
+						"label": "Font",
+						"type": "font",
+						"default": "Inter"
+					},
+					{
+						"id": "headingFontWeight",
+						"label": "Weight",
+						"type": "slider",
+						"default": 900,
+						"min": 100,
+						"max": 900,
+						"step": 100
+					}
+				]
+			},
+			{
+				"label": "Backdrop",
+				"fields": [
+					{
+						"id": "transparentBackground",
+						"label": "Transparent background",
+						"type": "toggle",
+						"default": false
+					},
+					{
+						"id": "bgColor",
+						"label": "Background",
+						"type": "color",
+						"default": "#0a0c14"
+					}
+				]
+			}
+		]
+	}
+}
